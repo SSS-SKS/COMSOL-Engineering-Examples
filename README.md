@@ -1,6 +1,10 @@
+<img src="assets/cover.svg" alt="COMSOL Engineering Examples" width="100%" />
+
 # COMSOL Engineering Examples
 
 [![Reference checks](https://github.com/SSS-SKS/COMSOL-Engineering-Examples/actions/workflows/check.yml/badge.svg)](https://github.com/SSS-SKS/COMSOL-Engineering-Examples/actions/workflows/check.yml) · [MIT](LICENSE) · [中文说明](#复算方法)
+
+[Quick start](#quick-start) · [Model](DiffusionSweep.java) · [Reference results](reference.csv) · [Verification](verify.py)
 
 A COMSOL Java automation example with an exact answer. Build a mesh, solve two forcing modes on three grids, integrate the squared error, and check the observed order of convergence. Python uses only the standard library.
 
