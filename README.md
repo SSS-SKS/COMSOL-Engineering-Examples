@@ -12,6 +12,12 @@ A COMSOL Java automation example with an exact answer. Build a mesh, solve two f
 |---|---|---|
 | ![Grid](grid.png) | ![Field](field.png) | ![Error](residual.png) |
 
+## COMSOL 建模指南
+
+[案例选型表与建模记录](docs/guide.md) · [分层壳与热应力](docs/shell.md) · [自然对流与非饱和渗流](docs/flow.md) · [官方算例复算](docs/checks.md)
+
+按目标量选择物理场，逐项核对材料方向、连接、初值、求解与守恒。下方扩散算例展示如何用解析解检验网格误差。
+
 ## Quick start
 
 With Python 3.10+ alone, check the [six exported rows](reference.csv) and reproduce the convergence rates.
